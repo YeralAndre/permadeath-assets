@@ -328,5 +328,32 @@
         "volume": 1.0
       }
     ]
+  },
+  "evento.dragon_battle_intro": {
+    "sounds": [
+      {
+        "name": "permadeath:evento/dragon_battle_intro",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "evento.dragon_battle_loop": {
+    "sounds": [
+      {
+        "name": "permadeath:evento/dragon_battle_loop",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "evento.dragon_battle_outro": {
+    "sounds": [
+      {
+        "name": "permadeath:evento/dragon_battle_outro",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
   }
 }
