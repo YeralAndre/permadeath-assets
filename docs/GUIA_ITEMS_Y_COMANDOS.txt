@@ -1,0 +1,25 @@
+GUÍA DE ÍTEMS CUSTOM Y COMANDOS — PermaDeath Resource Pack (MC 26.3)
+======================================================================
+
+Namespace unificado: permadeath
+Formato del pack: Minecraft Java 26.3 (min_format: [97, 0], max_format: [97, 1])
+Resolución de texturas: 128x128 (mantra.png animada: 128x3840, 30 frames, loop ping-pong)
+
+Renombres aplicados por compatibilidad con Minecraft:
+- gap+.png -> gap_plus.png (el carácter '+' no es válido en rutas de recursos de Minecraft)
+- cristal_profundidades_preview.png -> cristal_profundidades.png
+- esencia_beggining.png -> esencia_beginning.png
+
+Comandos /give de prueba (Minecraft Java 26.3 usando minecraft:item_model):
+--------------------------------------------------------------------------
+/give @s minecraft:enchanted_book[minecraft:item_model="permadeath:mantra"] 1
+/give @s minecraft:netherite_boots[minecraft:item_model="permadeath:botas_armadura_vacio",minecraft:equippable={slot:"feet",asset_id:"permadeath:armadura_vacio"}] 1
+/give @s minecraft:potion[minecraft:item_model="permadeath:brebaje_susurros"] 1
+/give @s minecraft:netherite_chestplate[minecraft:item_model="permadeath:carapazon_warden"] 1
+/give @s minecraft:netherite_helmet[minecraft:item_model="permadeath:casco_armadura_vacio",minecraft:equippable={slot:"head",asset_id:"permadeath:armadura_vacio"}] 1
+/give @s minecraft:amethyst_shard[minecraft:item_model="permadeath:cristal_profundidades"] 1
+/give @s minecraft:nether_star[minecraft:item_model="permadeath:esencia_beginning"] 1
+/give @s minecraft:enchanted_golden_apple[minecraft:item_model="permadeath:gap_plus"] 1
+/give @s minecraft:netherite_leggings[minecraft:item_model="permadeath:grebas_armadura_vacio",minecraft:equippable={slot:"legs",asset_id:"permadeath:armadura_vacio"}] 1
+/give @s minecraft:golden_apple[minecraft:item_model="permadeath:manzana_vitalidad"] 1
+/give @s minecraft:netherite_chestplate[minecraft:item_model="permadeath:pechera_armadura_vacio",minecraft:equippable={slot:"chest",asset_id:"permadeath:armadura_vacio"}] 1

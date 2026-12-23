@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "permadeath:armadura_vacio"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "permadeath:armadura_vacio"
+      }
+    ]
+  }
+}

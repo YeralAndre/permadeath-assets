@@ -1,0 +1,332 @@
+{
+  "ambiente.dia1_invocacion_pepin": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia1_invocacion_pepin",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia3_nether_death_train": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia3_nether_death_train",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia6_dungeons": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia6_dungeons",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia9_the_end": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia9_the_end",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia12_dualidad_sombras": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia12_dualidad_sombras",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia15_dimension": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia15_dimension",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia18_ascension": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia18_ascension",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia21_oceano": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia21_oceano",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia24_apocalipsis_toxica": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia24_apocalipsis_toxica",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia27_mundo_helado": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia27_mundo_helado",
+        "stream": true,
+        "volume": 0.85
+      }
+    ]
+  },
+  "ambiente.dia30_juicio_tutankamon": {
+    "sounds": [
+      {
+        "name": "permadeath:ambiente/dia30_juicio_tutankamon",
+        "stream": true,
+        "volume": 0.9
+      }
+    ]
+  },
+  "musica.tutankamon_fase1": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/tutankamon_fase1",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "musica.tutankamon_fase2": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/tutankamon_fase2",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "musica.dragon_battle": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/dragon_battle",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "musica.wither_emperador": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/wither_emperador",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "musica.elder_guardian_ascenso": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/elder_guardian_ascenso",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "musica.wardens_terror": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/wardens_terror",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "musica.wardens_combate": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/wardens_combate",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "musica.raids_the_beginning": {
+    "sounds": [
+      {
+        "name": "permadeath:musica/raids_the_beginning",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "leitmotiv.dean_revoult": {
+    "subtitle": "subtitles.permadeath.leitmotiv.dean_revoult",
+    "sounds": [
+      {
+        "name": "permadeath:leitmotiv/dean_revoult",
+        "stream": false,
+        "volume": 0.95
+      }
+    ]
+  },
+  "leitmotiv.mrib": {
+    "subtitle": "subtitles.permadeath.leitmotiv.mrib",
+    "sounds": [
+      {
+        "name": "permadeath:leitmotiv/mrib",
+        "stream": false,
+        "volume": 0.95
+      }
+    ]
+  },
+  "leitmotiv.griend": {
+    "subtitle": "subtitles.permadeath.leitmotiv.griend",
+    "sounds": [
+      {
+        "name": "permadeath:leitmotiv/griend",
+        "stream": false,
+        "volume": 1.0
+      }
+    ]
+  },
+  "leitmotiv.pepin": {
+    "subtitle": "subtitles.permadeath.leitmotiv.pepin",
+    "sounds": [
+      {
+        "name": "permadeath:leitmotiv/pepin",
+        "stream": false,
+        "volume": 0.95
+      }
+    ]
+  },
+  "sfx.consumible_endgame": {
+    "subtitle": "subtitles.permadeath.sfx.consumible_endgame",
+    "sounds": [
+      {
+        "name": "permadeath:sfx/consumible_endgame",
+        "stream": false,
+        "volume": 1.0
+      }
+    ]
+  },
+  "sfx.consumible_bajo": {
+    "subtitle": "subtitles.permadeath.sfx.consumible_bajo",
+    "sounds": [
+      {
+        "name": "permadeath:sfx/consumible_bajo",
+        "stream": false,
+        "volume": 0.9
+      }
+    ]
+  },
+  "sfx.talisman_equipar": {
+    "subtitle": "subtitles.permadeath.sfx.talisman_equipar",
+    "sounds": [
+      {
+        "name": "permadeath:sfx/talisman_equipar",
+        "stream": false,
+        "volume": 0.9
+      }
+    ]
+  },
+  "sfx.talisman_seguro_debilidad": {
+    "subtitle": "subtitles.permadeath.sfx.talisman_equipar",
+    "sounds": [
+      {
+        "name": "permadeath:sfx/talisman_equipar",
+        "stream": false,
+        "volume": 0.9,
+        "pitch": 0.95
+      }
+    ]
+  },
+  "sfx.talisman_cristal_profundidades": {
+    "subtitle": "subtitles.permadeath.sfx.talisman_equipar",
+    "sounds": [
+      {
+        "name": "permadeath:sfx/talisman_equipar",
+        "stream": false,
+        "volume": 0.9,
+        "pitch": 1.15
+      }
+    ]
+  },
+  "sfx.latido_a": {
+    "sounds": [
+      {
+        "name": "permadeath:sfx/latido_a",
+        "stream": false,
+        "volume": 0.95
+      }
+    ]
+  },
+  "sfx.latido_b": {
+    "sounds": [
+      {
+        "name": "permadeath:sfx/latido_b",
+        "stream": false,
+        "volume": 0.95
+      }
+    ]
+  },
+  "sfx.stinger_transicion": {
+    "sounds": [
+      {
+        "name": "permadeath:sfx/stinger_transicion",
+        "stream": false,
+        "volume": 1.0
+      }
+    ]
+  },
+  "ui.manzana_vitalidad_aviso": {
+    "subtitle": "subtitles.permadeath.ui.manzana_vitalidad_aviso",
+    "sounds": [
+      {
+        "name": "permadeath:ui/manzana_vitalidad_aviso",
+        "stream": false,
+        "volume": 0.95
+      }
+    ]
+  },
+  "ui.dia30_evento_critico": {
+    "subtitle": "subtitles.permadeath.ui.dia30_evento_critico",
+    "sounds": [
+      {
+        "name": "permadeath:ui/dia30_evento_critico",
+        "stream": false,
+        "volume": 1.0
+      }
+    ]
+  },
+  "evento.muerte_propia": {
+    "subtitle": "subtitles.permadeath.evento.muerte_propia",
+    "sounds": [
+      {
+        "name": "permadeath:evento/muerte_propia",
+        "stream": false,
+        "volume": 1.0
+      }
+    ]
+  },
+  "evento.death_train_global": {
+    "subtitle": "subtitles.permadeath.evento.death_train_global",
+    "sounds": [
+      {
+        "name": "permadeath:evento/death_train_global",
+        "stream": false,
+        "volume": 1.0
+      }
+    ]
+  }
+}

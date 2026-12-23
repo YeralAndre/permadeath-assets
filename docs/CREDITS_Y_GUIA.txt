@@ -1,0 +1,34 @@
+GUÍA RÁPIDA Y CRÉDITOS — PermaDeath Audio Pack
+================================================
+
+1. Contenido del ZIP
+--------------------
+- assets/permadeath/sounds.json      -> Registro completo de las secciones 5.2, 5.3 y 5.4 (35 eventos, 33 archivos .ogg).
+- assets/permadeath/lang/es_es.json  -> Subtítulos en español.
+- assets/permadeath/sounds/          -> 33 archivos .ogg Vorbis (44.1 kHz):
+    * ambiente/  (11 loops estéreo, stream: true)
+    * musica/    (8 loops estéreo, stream: true)
+    * leitmotiv/ (4 temas cortos estéreo, stream: false)
+    * sfx/       (6 archivos mono/stinger, stream: false)
+    * ui/        (2 alertas estéreo, stream: false)
+    * evento/    (2 sonidos globales estéreo, stream: false)
+- comandos_playsound.txt               -> Comandos /playsound y /stopsound listos para probar y ejemplo YAML.
+
+2. Instalación en tu Resource Pack
+----------------------------------
+- Si ya tienes tu resource pack: copia la carpeta `assets/permadeath/` dentro de `assets/` de tu pack (conserva tu `pack.mcmeta` actual).
+- Si lo usas como pack separado: agrega tu `pack.mcmeta` en la raíz usando el `pack_format` (o `min_format` / `max_format`) exacto de tu versión de Minecraft Java (26.3).
+- Si usas otro namespace en vez de `permadeath`, renombra la carpeta y reemplaza `"permadeath:"` en `sounds.json` y `es_es.json`.
+
+3. Reemplazar pistas por música larga o grabaciones externas
+------------------------------------------------------------
+Sustituye cualquier `.ogg` manteniendo exactamente el mismo nombre y ruta:
+- SFX posicional (mono):
+  ffmpeg -i entrada.wav -ac 1 -ar 44100 -c:a libvorbis -q:a 3 salida.ogg
+- Música / ambiente / alertas globales (estéreo):
+  ffmpeg -i entrada.wav -ac 2 -ar 44100 -c:a libvorbis -q:a 3 salida.ogg
+
+4. Derechos y licencia
+----------------------
+Los 33 archivos `.ogg` incluidos fueron sintetizados proceduralmente para este paquete (audio original, sin samples ni música comercial). Puedes usarlos, editarlos y distribuirlos libremente en tu servidor.
+Si sustituyes pistas por obras CC-BY, agrega aquí los créditos correspondientes.
