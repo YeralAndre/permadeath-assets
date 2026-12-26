@@ -3,16 +3,16 @@ GUÍA RÁPIDA Y CRÉDITOS — PermaDeath Audio Pack
 
 1. Contenido del ZIP
 --------------------
-- assets/permadeath/sounds.json      -> Registro completo de las secciones 5.2, 5.3 y 5.4 (35 eventos, 33 archivos .ogg).
+- assets/permadeath/sounds.json      -> Registro completo de audio del evento (38 eventos, 36 archivos .ogg).
 - assets/permadeath/lang/es_es.json  -> Subtítulos en español.
-- assets/permadeath/sounds/          -> 33 archivos .ogg Vorbis (44.1 kHz):
+- assets/permadeath/sounds/          -> 36 archivos .ogg Vorbis (44.1 kHz):
     * ambiente/  (11 loops estéreo, stream: true)
     * musica/    (8 loops estéreo, stream: true)
     * leitmotiv/ (4 temas cortos estéreo, stream: false)
     * sfx/       (6 archivos mono/stinger, stream: false)
     * ui/        (2 alertas estéreo, stream: false)
-    * evento/    (2 sonidos globales estéreo, stream: false)
-- comandos_playsound.txt               -> Comandos /playsound y /stopsound listos para probar y ejemplo YAML.
+    * evento/    (5 pistas globales estéreo)
+- assets/permadeath/items/ y models/ -> 17 ítems custom (`minecraft:item_model`) y armadura (`equipment/`).
 
 2. Instalación en tu Resource Pack
 ----------------------------------
@@ -30,5 +30,5 @@ Sustituye cualquier `.ogg` manteniendo exactamente el mismo nombre y ruta:
 
 4. Derechos y licencia
 ----------------------
-Los 33 archivos `.ogg` incluidos fueron sintetizados proceduralmente para este paquete (audio original, sin samples ni música comercial). Puedes usarlos, editarlos y distribuirlos libremente en tu servidor.
+Los archivos `.ogg` originales incluidos fueron producidos para este paquete. Puedes usarlos, editarlos y distribuirlos libremente en tu servidor.
 Si sustituyes pistas por obras CC-BY, agrega aquí los créditos correspondientes.
