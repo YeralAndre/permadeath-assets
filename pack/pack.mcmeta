@@ -1,13 +1,13 @@
 {
   "pack": {
-    "description": "PermaDeath — Audio & Items Custom Pack (MC 26.3)",
+    "description": "PermaDeath — Audio, Items & Mobs Custom Pack (MC 26.3–26.4.1)",
     "min_format": [
       97,
       0
     ],
     "max_format": [
-      97,
-      1
+      104,
+      0
     ]
   }
 }

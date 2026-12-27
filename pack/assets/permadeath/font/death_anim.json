@@ -1,0 +1,20 @@
+{
+  "providers": [
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_00.png", "ascent": 48, "height": 128, "chars": ["\uE100"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_01.png", "ascent": 48, "height": 128, "chars": ["\uE101"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_02.png", "ascent": 48, "height": 128, "chars": ["\uE102"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_03.png", "ascent": 48, "height": 128, "chars": ["\uE103"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_04.png", "ascent": 48, "height": 128, "chars": ["\uE104"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_05.png", "ascent": 48, "height": 128, "chars": ["\uE105"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_06.png", "ascent": 48, "height": 128, "chars": ["\uE106"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_07.png", "ascent": 48, "height": 128, "chars": ["\uE107"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_08.png", "ascent": 48, "height": 128, "chars": ["\uE108"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_09.png", "ascent": 48, "height": 128, "chars": ["\uE109"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_10.png", "ascent": 48, "height": 128, "chars": ["\uE10A"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_11.png", "ascent": 48, "height": 128, "chars": ["\uE10B"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_12.png", "ascent": 48, "height": 128, "chars": ["\uE10C"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_13.png", "ascent": 48, "height": 128, "chars": ["\uE10D"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_14.png", "ascent": 48, "height": 128, "chars": ["\uE10E"] },
+    { "type": "bitmap", "file": "permadeath:gui/death_anim/frame_15.png", "ascent": 48, "height": 128, "chars": ["\uE10F"] }
+  ]
+}
